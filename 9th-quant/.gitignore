@@ -1,0 +1,27 @@
+# 데이터 — 백테스트에 실제 쓰이는 최종 산출물만 커밋, 재수집 가능한 중간 캐시는 제외
+프로젝트/data/raw/kr_price.parquet
+프로젝트/data/raw/kr_finance.parquet
+프로젝트/data/raw/kr_kospi200.parquet
+프로젝트/data/raw/us_price.parquet
+프로젝트/data/raw/us_finance.parquet
+
+# 백테스트 결과 차트
+프로젝트/results/
+
+# 캐시/로그
+프로젝트/docs_cache/
+docs_cache/
+*.log
+
+# 파이썬 캐시
+__pycache__/
+*.pyc
+*.pyo
+
+# 주피터
+.ipynb_checkpoints/
+
+# 환경
+.env
+venv/
+.venv/
